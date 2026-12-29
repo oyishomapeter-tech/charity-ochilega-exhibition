@@ -1,0 +1,8 @@
+When the film is ready:
+
+1. Export it as an MP4 (H.264 video, AAC audio).
+2. Name it exactly: a-time-called-human.mp4
+3. Put it in this folder.
+
+That is all. The "coming soon" panel on the page is replaced by the film automatically.
+No code needs to change.
